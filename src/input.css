@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .text-body {
+    font-size: 25px;
+  }
+
+  @variant hover {
+    .text-body {
+      font-size: 40px;
+      background: red;
+      color:white;
+    }
+  }
+}
